@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
+@layer base {
+  body {
+    @apply font-sans antialiased text-[#1A1A1A] bg-[#F9F9F9];
+  }
+}
+
+/* Custom animations from original file */
+@keyframes scroll-down { 
+  0% { transform: translateY(-100%); } 
+  100% { transform: translateY(100%); } 
+} 
+.animate-scroll-down { 
+  animation: scroll-down 2s ease-in-out infinite; 
+} 
+
+/* Reset for custom select */
+select { 
+  background-image: none !important; 
+}
